@@ -2,6 +2,8 @@
 
 [返回项目首页](../README.md) · [命令行用法](cli.md) · [接入 Breeze TTS 2](breeze.md)
 
+网页看不到截图时，可[下载源码 ZIP](https://github.com/shuoyukong-hub/iterdrama-studio/archive/refs/heads/main.zip) 并完整解压。双击 `docs/workbench.html` 打开离线图解，点击图片查看原图。请保留同目录中的 `screenshots` 文件夹。
+
 本文用六段练习稿[《录音室试音》](examples/voice_check.json)演示 Windows 工作台 2.0.4 的八个页面。先让试音员阿青数到三，再把同一句问话说两遍。你可以从这两次问话入手，试着调整分段、核对说话人、修改语速和停顿。
 
 **无需模型的路线**是作品首页 → 剧本编辑 → 版本对比 → 导出文字稿。准备在线创作或合成时，先到[系统设置](#8-系统设置)确认服务。所有截图来自真实界面。配音页使用手工设置的教学曲线，评审页保留未评分状态。

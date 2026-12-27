@@ -4,6 +4,8 @@ IterDrama 把故事梗概写成多人对白。你可以用**反馈循环**逐轮
 
 **Windows 工作台 2.0.4**　·　[快速开始](#快速开始)　·　[八个页面图解](docs/workbench.md)　·　[命令行用法](docs/cli.md)　·　[更新说明](docs/release-2.0.4.md)　·　[MIT 许可](LICENSE)
 
+**离线看图**　如果网页上的截图加载不出来，可以[下载源码 ZIP](https://github.com/shuoyukong-hub/iterdrama-studio/archive/refs/heads/main.zip)，完整解压后双击 `docs/workbench.html`。用左右方向键翻页，点击截图放大，无需安装 Python。
+
 ![配音工作室显示录音室试音的 6 段台词、情绪曲线以及第 5 段的强度、语速和停顿](docs/screenshots/studio.png)
 
 *配音工作室中的《录音室试音》。图中曲线和第 5 段参数由人手工设置，用于展示操作位置。练习稿默认使用中性演绎，尚未合成音频。*

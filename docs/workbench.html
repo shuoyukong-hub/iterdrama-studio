@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>IterDrama Studio 2.0.4 · 八页图解</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#202842;background:#f6f7fc;font:16px/1.72 "Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif}
+main{max-width:1640px;margin:auto;padding:0 clamp(18px,4vw,78px) 26px}
+header,nav,footer,.control{display:flex;align-items:center}
+header{gap:14px;padding:19px 0 14px}
+h1,h2,h3,p,figure{margin:0}
+header b{font:bold 24px/1 "Segoe UI",sans-serif;letter-spacing:-.8px;color:#5243c3}
+h1{font-size:16px;line-height:1.3;font-weight:600;border-left:1px solid #c9cee3;padding-left:14px}
+header small,figcaption,footer,.note{color:#535f7b;font-size:14px}
+header small{margin-left:auto}
+nav{gap:8px;border-bottom:1px solid #d7dceb;justify-content:space-between}
+a{color:inherit;text-decoration:none}
+nav a{border-bottom:3px solid transparent;padding:11px 2px;font-size:15px;white-space:nowrap}
+nav span{font:600 12px/1 Consolas,monospace;color:#64708c;margin-right:6px}
+nav a:hover,nav a[aria-current=page],nav a[aria-current=page] span{color:#5140c3;border-color:#5746d4}
+nav a[aria-current=page]{font-weight:700}
+section{display:grid;grid-template-columns:minmax(0,1fr) clamp(255px,23vw,340px);gap:clamp(24px,3.2vw,56px);align-items:start;padding:clamp(24px,4vh,48px) 0 20px}
+[hidden]{display:none!important}
+.screen{background:white;display:block;padding:0;border:0;cursor:zoom-in;width:100%;box-shadow:0 8px 26px #26378712;border-radius:8px;overflow:hidden;outline:1px solid #dce1ef}
+img{display:block;max-width:100%;width:100%;height:auto}
+figcaption{display:flex;justify-content:space-between;gap:8px;padding-top:12px;font-size:13px}
+figcaption span{color:#5140c3}
+.number{font-size:15px;font-weight:650;color:#5545c5;letter-spacing:.04em}
+h2{font-size:clamp(22px,2.05vw,34px);line-height:1.35;margin:9px 0 17px;letter-spacing:-.02em}
+article p{margin-bottom:14px}
+.note{border-left:3px solid #b1adeb;padding:0 0 0 13px}
+footer{justify-content:space-between;gap:10px;border-top:1px solid #dce1ec;padding-top:17px}
+.control{gap:10px}
+footer a,.close{border:1px solid #cdd3e4;padding:7px 17px;border-radius:7px;background:white;color:#343b58;line-height:1.5;font-size:14px;cursor:pointer;white-space:nowrap}
+footer a:last-child{background:#5746d4;color:white;border-color:#5746d4}
+a:hover,button:hover{filter:brightness(.96)}
+:focus-visible{outline:3px solid #8c7ffa!important;outline-offset:4px}
+dialog{padding:0;border:0;max-width:98vw;max-height:96vh;width:max-content;background:white;overflow:auto;overscroll-behavior:contain}
+dialog::backdrop{background:#101428cb}
+dialog img{max-width:none;width:1500px;cursor:zoom-out}
+.close{position:fixed;right:4vw;top:4vh;background:#282e4a;color:white;border-color:#717999}
+@media(max-width:1100px){nav{display:grid;grid-template-columns:repeat(4,1fr);gap:3px 10px}nav a{padding:5px 0;text-align:center}section{grid-template-columns:minmax(0,1fr) 247px}article{font-size:15px}article p{margin-bottom:10px}}
+@media(max-width:850px){section{display:flex;flex-direction:column;gap:18px}article{display:contents}.number{order:-3}h2{order:-2;margin:-12px 0 0}figure{order:-1;width:100%}article p{margin:0}header small{display:none}header{gap:10px}h1{padding-left:10px}footer{flex-wrap:wrap}footer small{display:none}.control{justify-content:space-between;width:100%}nav span{display:none}nav a{font-size:14px}nav{gap:3px 0}figcaption{font-size:12px}}
+@media(max-width:460px){header b{font-size:21px}h1{font-size:14px}nav a{font-size:13px}main{padding:0 13px 20px}section{padding-top:15px}figcaption{padding-top:7px}}
+@page{size:A4 landscape;margin:12mm}
+@media print{body{background:white}header,nav,footer,dialog,figcaption span{display:none!important}main{padding:0}section,section[hidden]{display:grid!important;grid-template-columns:184mm 1fr;gap:9mm;padding-top:10mm;break-inside:avoid;break-after:page}section:last-of-type{break-after:auto}article{display:block;font-size:11pt}.screen{box-shadow:none}h2{font-size:18pt;margin:3mm 0}article p{margin-bottom:3mm}}
+</style></head>
+<body><main>
+<header><b>IterDrama</b><h1>Windows 工作台图解</h1><small>《录音室试音》　·　2.0.4</small></header>
+<nav aria-label="八个工作页面">
+<a href="#library"><span>01</span>作品首页</a>
+<a href="#brief"><span>02</span>创作配置</a>
+<a href="#editor"><span>03</span>剧本编辑</a>
+<a href="#review"><span>04</span>反馈评审</a>
+<a href="#compare"><span>05</span>版本对比</a>
+<a href="#cast"><span>06</span>角色画像</a>
+<a href="#studio"><span>07</span>配音工作室</a>
+<a href="#settings"><span>08</span>系统设置</a>
+</nav>
+<section id="library" aria-labelledby="heading-library">
+<figure>
+<button class="screen" type="button" aria-label="查看作品首页原图"><img src="screenshots/library.png" alt="作品首页有一份待评审的录音室试音练习稿，右上角可导入剧本或新建作品" width="1500" height="948"></button>
+<figcaption>Windows 工作台 2.0.4　·　作品首页<span>点击放大 ↗</span></figcaption>
+</figure>
+<article><div class="number">01　/　08　　作品首页</div>
+<h2 id="heading-library">打开《录音室试音》</h2>
+<p>从一份六段的短稿开始。阿青数完“一，二，三”，向录音师问了两次“这样听得清吗？”</p><p>点击「打开练习稿」。这份稿子有两位对白角色和一位旁白，初始状态为待评审。</p><p class="note">只想试用编辑和导出时，直接去第 3 页。修改后再次打开练习稿，会另建一份原稿。</p></article>
+</section>
+<section id="brief" aria-labelledby="heading-brief">
+<figure>
+<button class="screen" type="button" aria-label="查看创作配置原图"><img src="screenshots/brief.png" alt="创作配置展示试音梗概、两位角色、三条验收要求和目标字符数" width="1500" height="948"></button>
+<figcaption>Windows 工作台 2.0.4　·　创作配置<span>点击放大 ↗</span></figcaption>
+</figure>
+<article><div class="number">02　/　08　　创作配置</div>
+<h2 id="heading-brief">让剧情要求可以核对</h2>
+<p>把人物关系写进角色设定。验收要求写清楚谁先说了什么、谁根据哪条信息采取行动。</p><p>例如，小夏确认听得清之后，才请阿青放慢最后一句。图中补充了梗概和三条要求。</p><p class="note">点击生成会调用模型。只练习编辑时跳过这一步，直接使用导入稿。</p></article>
+</section>
+<section id="editor" aria-labelledby="heading-editor">
+<figure>
+<button class="screen" type="button" aria-label="查看剧本编辑原图"><img src="screenshots/editor.png" alt="公开版剧本编辑页选中练习稿的第 3 段，右侧是阿青的台词" width="1500" height="948"></button>
+<figcaption>Windows 工作台 2.0.4　·　剧本编辑<span>点击放大 ↗</span></figcaption>
+</figure>
+<article><div class="number">03　/　08　　剧本编辑</div>
+<h2 id="heading-editor">把数数和问话拆开</h2>
+<p>选中第 3 段，确认右侧发声人是阿青。把光标放在“三。”之后、问话之前。</p><p>点击「拆分」，再点「保存版本」。总段数从 6 变成 7，两段都应由阿青说。</p><p class="note">配音时可以分别设置停顿和语速。正文修改后，记得检查原来的演绎计划是否仍适用。</p></article>
+</section>
+<section id="review" aria-labelledby="heading-review">
+<figure>
+<button class="screen" type="button" aria-label="查看反馈评审原图"><img src="screenshots/review.png" alt="练习稿尚未评审，右侧列出八个评分维度，下方可选手动保存的版本" width="1500" height="948"></button>
+<figcaption>Windows 工作台 2.0.4　·　反馈评审<span>点击放大 ↗</span></figcaption>
+</figure>
+<article><div class="number">04　/　08　　反馈评审</div>
+<h2 id="heading-review">从问题回到原句</h2>
+<p>点击「可配音性」可在本机检查分段与角色覆盖。拆分之后正文仍有 73 个字符，对白从 4 段变为 5 段。</p><p>连接评审模型后，点击「重新评审」检查当前稿。在「问题与证据」定位原句，在「迭代记录」核对修订结果。</p><p class="note">图中尚未评分。「继续自动优化」会尝试改稿，可能消耗模型额度。</p></article>
+</section>
+<section id="compare" aria-labelledby="heading-compare">
+<figure>
+<button class="screen" type="button" aria-label="查看版本对比原图"><img src="screenshots/compare.png" alt="完整对比中的一处拆分，数数和问句由同一位角色分别说出" width="1500" height="948"></button>
+<figcaption>Windows 工作台 2.0.4　·　版本对比<span>点击放大 ↗</span></figcaption>
+</figure>
+<article><div class="number">05　/　08　　版本对比</div>
+<h2 id="heading-compare">核对版本差异</h2>
+<p>左侧选「导入原稿」，右侧选「手动保存」。取消「只看差异」可一起阅读上下文。</p><p>红色是原先的第 3 段。右侧两段绿色文字应完整保留原台词，发声人仍是阿青。</p><p class="note">点击「导出对比」可保存 HTML。想继续用六段原稿练习配音，回首页再点「打开练习稿」。</p></article>
+</section>
+<section id="cast" aria-labelledby="heading-cast">
+<figure>
+<button class="screen" type="button" aria-label="查看角色画像原图"><img src="screenshots/cast.png" alt="角色画像显示阿青的角色信息、当前使用的豆包预设声音和其他角色的占用情况" width="1500" height="948"></button>
+<figcaption>Windows 工作台 2.0.4　·　角色画像<span>点击放大 ↗</span></figcaption>
+</figure>
+<article><div class="number">06　/　08　　角色画像</div>
+<h2 id="heading-cast">给每位角色选声</h2>
+<p>先核对年龄、身份和性格，再试听一句。小夏需要清楚地给出指示，阿青要把同一句话读出两种节奏。</p><p>图中展示豆包预设声音。使用 Breeze 时，可按画像设计音色，或从语音库选择已获授权的单人录音并填写逐字稿。</p><p class="note">旁白也需要声音。切换语音后端后，请重新检查每位角色的声音绑定。</p></article>
+</section>
+<section id="studio" aria-labelledby="heading-studio">
+<figure>
+<button class="screen" type="button" aria-label="查看配音工作室原图"><img src="screenshots/studio.png" alt="配音工作室的教学曲线和第 5 段演绎设置，时间轴按文本长度预览" width="1500" height="948"></button>
+<figcaption>Windows 工作台 2.0.4　·　配音工作室<span>点击放大 ↗</span></figcaption>
+</figure>
+<article><div class="number">07　/　08　　配音工作室</div>
+<h2 id="heading-studio">把第二次问话放慢</h2>
+<p>在六段原稿里选第 5 段“这样，听得清吗？”。试着把语速调到 0.92 倍、强度调到 0.40，点击「保存演绎」。</p><p>选好声音并连接语音服务后，试听第 3 段和第 5 段。比较两句的停顿，留意阿青的声音是否一致。</p><p class="note">图中 12 个节点和第 5 段参数为手工教学设置。点击「规划演绎」才会调用导演模型。图中尚未合成音频。</p></article>
+</section>
+<section id="settings" aria-labelledby="heading-settings">
+<figure>
+<button class="screen" type="button" aria-label="查看系统设置原图"><img src="screenshots/settings.png" alt="系统设置显示写作模型、独立评审通道、语音后端、参考语音库和导出位置" width="1500" height="948"></button>
+<figcaption>Windows 工作台 2.0.4　·　系统设置<span>点击放大 ↗</span></figcaption>
+</figure>
+<article><div class="number">08　/　08　　系统设置</div>
+<h2 id="heading-settings">按任务连接服务</h2>
+<p>写作与导演、评审与核验、语音合成分开设置。导入、编辑、版本对比和文字导出均可在本机完成。</p><p>使用本机 Breeze 前，确认服务地址可用，并到「角色画像」为所有发声人准备声音。建议先用一句短台词试音。</p><p class="note">本机合成时，文本仍按写作和评审各自的配置发送。使用私人剧本前，先核对三个服务的实际地址。</p></article>
+</section>
+<footer>
+<small>用方向键 ← → 翻页，点击截图查看原图。打印时会包含全部八页。</small>
+<div class="control"><a id="prev" href="#settings">上一页</a><a id="next" href="#brief">下一页</a></div>
+</footer></main>
+<dialog aria-label="界面原图"><button class="close" type="button">关闭原图 ×</button><img alt="界面原图" width="1500" height="948"></dialog>
+<script>
+const tabs = [...document.querySelectorAll('nav a')];
+const pages = [...document.querySelectorAll('section')];
+const previous = document.getElementById('prev');
+const next = document.getElementById('next');
+const zoom = document.querySelector('dialog');
+function displayPage() {
+    const active = Math.max(0, pages.findIndex(page => '#' + page.id === location.hash));
+    tabs.forEach((tab, i) => {
+        pages[i].hidden = i !== active;
+        if (i === active) tab.setAttribute('aria-current', 'page');
+        else tab.removeAttribute('aria-current');
+    });
+    previous.hash = tabs[(active + tabs.length - 1) % tabs.length].hash;
+    next.hash = tabs[(active + 1) % tabs.length].hash;
+    previous.textContent = active === 0 ? '末页' : '上一页';
+    next.textContent = active === tabs.length - 1 ? '返回首页' : '下一页';
+    window.scrollTo(0, 0);
+}
+addEventListener('hashchange', displayPage);
+displayPage();
+document.querySelectorAll('.screen').forEach(button => button.addEventListener('click', () => {
+    const pic = zoom.querySelector('img');
+    pic.src = button.firstElementChild.src;
+    pic.alt = button.firstElementChild.alt;
+    zoom.showModal();
+    zoom.scrollTo(0, 0);
+}));
+zoom.addEventListener('click', () => zoom.close());
+addEventListener('keydown', event => {
+    if (zoom.open || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
+        event.preventDefault();
+        location.hash = (event.key === 'ArrowRight' ? next : previous).hash;
+    }
+});
+</script></body></html>
