@@ -1,0 +1,57 @@
+{
+  "zh_male_linjiananhai_uranus_bigtts": {
+    "gender": "male",
+    "style": {
+      "age_group": 2,
+      "seriousness": 2
+    },
+    "acoustic": {
+      "pitch": 4,
+      "energy": 4
+    }
+  },
+  "zh_male_baqiqingshu_uranus_bigtts": {
+    "gender": "male",
+    "style": {
+      "age_group": 4,
+      "seriousness": 5
+    },
+    "acoustic": {
+      "pitch": 2,
+      "energy": 3
+    }
+  },
+  "zh_male_ruyayichen_uranus_bigtts": {
+    "gender": "male",
+    "style": {
+      "age_group": 3,
+      "seriousness": 3
+    },
+    "acoustic": {
+      "pitch": 3,
+      "energy": 3
+    }
+  },
+  "zh_female_vv_uranus_bigtts": {
+    "gender": "female",
+    "style": {
+      "age_group": 2,
+      "seriousness": 2
+    },
+    "acoustic": {
+      "pitch": 4,
+      "energy": 4
+    }
+  },
+  "zh_female_xiaohe_uranus_bigtts": {
+    "gender": "female",
+    "style": {
+      "age_group": 3,
+      "seriousness": 4
+    },
+    "acoustic": {
+      "pitch": 3,
+      "energy": 3
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "录音室试音",
+  "word_count": 73,
+  "story_core": {},
+  "characters": [
+    {"name":"小夏","aliases":[],"gender":"male","age_band":"adult","personality":"简洁","occupation_or_role":"录音师"},
+    {"name":"阿青","aliases":[],"gender":"female","age_band":"adult","personality":"自然","occupation_or_role":"试音员"}
+  ],
+  "segments": [
+    {"segment_id":"s0001","type":"narration","speaker":"narrator","text":"录音室里，两个人正在试音。"},
+    {"segment_id":"s0002","type":"dialogue","speaker":"小夏","text":"请用平常的声音，从一数到三。"},
+    {"segment_id":"s0003","type":"dialogue","speaker":"阿青","text":"一，二，三。这样听得清吗？"},
+    {"segment_id":"s0004","type":"dialogue","speaker":"小夏","text":"听得清。最后一句再慢一点。"},
+    {"segment_id":"s0005","type":"dialogue","speaker":"阿青","text":"这样，听得清吗？"},
+    {"segment_id":"s0006","type":"narration","speaker":"narrator","text":"两人摘下耳机，试音结束。"}
+  ]
+}

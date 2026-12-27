@@ -1,0 +1,120 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+*.so
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.cursor/
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific: generated audio output
+output/
+*.wav
+
+# Project-specific: pretrained models (large binaries)
+data/pretrained_models/
+
+# Project-specific: experiment results
+# Keep new local study archives and personal recordings out of source commits.
+/experiments/
+/docs/results/
+/docs/reports/
+/docs/paper/
+/docs/plans/
+/outputs/
+/mod/
+/desktop/release/
+/desktop/*.spec
+/desktop/assets/wiki_voices/
+/desktop/assets/demo*.json
+/desktop/assets/online_case.json
+/desktop/assets/*_case.json
+/desktop/assets/*_project.json
+/desktop/assets/*_private/
+/desktop/assets/*.db
+/configs/speaker_registry*.json
+/角色音色库/*
+!/角色音色库/sync.py
+*.flac
+*.mp3
+*.m4a
+*.ogg
+*.opus
+*.sqlite*
+*.db
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.gguf
+*.jsonl
+.pytest_cache/
+.ruff_cache/
+
+# Project-specific: TTS data archives
+data/tts/*.tgz
+data/tts/*.zip
+
+# Project-specific: temp/scratch files
+*.tmp
+ATTS_run_result.txt
+PROJECT_STRUCTURE.txt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Mypy / type checkers
+.mypy_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# 密钥：绝不入库
+.env
+.env.*
+*.env
+!.env.example
+*secret*.json
+secrets.env
+
+# 大体积本地资源（数据 / 第三方 TTS 仓库 / 模型）
+data/
+vendor/
+models/
+*.tgz
+*.zip
+
+# 编辑器/工具本地状态与备份
+.claude/
+*.bak
+*.bak_*
+*.bak-*
+*~
+
+# 渲染/临时产物
+*.aux
+*.orig
+_preview/
